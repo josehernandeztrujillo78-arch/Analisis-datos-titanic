@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Análisis Titanic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Análisis de Datos - Titanic</h1>
+
+    <button onclick="toggleGrafico()">Mostrar/Ocultar Gráficos</button>
+
+    <div id="graficos-container">
+        <div class="grafico">
+            <h2>Distribución de edades</h2>
+            <img src="graficos/distribucion_edades.png" alt="Distribución de edades">
+        </div>
+
+        <div class="grafico">
+            <h2>Supervivientes por género</h2>
+            <img src="graficos/supervivencia_genero.png" alt="Supervivencia por género">
+        </div>
+
+        <div class="grafico">
+            <h2>Supervivientes por clase</h2>
+            <img src="graficos/supervivencia_clase.png" alt="Supervivencia por clase">
+        </div>
+
+        <div class="grafico">
+            <h2>Tasa de supervivencia por clase y género</h2>
+            <img src="graficos/tasa_supervivencia_clase_genero.png" alt="Supervivencia clase y género">
+        </div>
+
+        <div class="grafico">
+            <h2>Distribución de edades por clase y supervivencia</h2>
+            <img src="graficos/edad_clase_supervivencia.png" alt="Supervivencia clase y supervivencia">
+        </div>
+
+        <div class="grafico">
+            <h2>Supervivientes por edad</h2>
+            <img src="graficos/supervivencia_por_edad.png" alt="Supervivencia por edad">
+        </div>
+
+        <div class="grafico">
+            <h2>Matriz de correlación</h2>
+            <img src="graficos/matriz_correlacion.png" alt="Matriz de correlación">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
